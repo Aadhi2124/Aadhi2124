@@ -22,7 +22,7 @@ public class Aadhishwar {
 
     String name       = "Aadhishwar P";
     String location   = "Chennai, Tamil Nadu, India";
-    String degree     = "B.Tech IT (2026), Panimalar Engineering College";
+    String degree     = "B.Tech IT (2026), Panimalar Engg College";
     String role       = "Java Full Stack Developer";
 
     String[] stack = {
@@ -46,7 +46,7 @@ public class Aadhishwar {
 </td>
 <td valign="top">
 
-<img width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="coding animation"/>
+<img width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="coding animation"/>
 
 </td>
 </tr>
